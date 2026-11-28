@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "963213034334",
+    "project_id": "practicaautenticacioncastrof",
+    "storage_bucket": "practicaautenticacioncastrof.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:963213034334:android:f2e6bce43dde997ed385cf",
+        "android_client_info": {
+          "package_name": "mx.itson.practicaautenticacioncastrof"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIWBtIjs6pSRb9ZLK-qCxsJ9O1GeiIyms"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
